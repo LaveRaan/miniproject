@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Manager</title>
+    <link rel="stylesheet" href="style25.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Employee Manager</h2>
+    <form id="empForm">
+        Name: <input type="text" id="name"><br><br>
+        Salary: <input type="number" id="salary"><br><br>
+        Department: <input type="text" id="department"><br><br>
+
+        <button type="submit">Add Employee</button>
+    </form><br><br>
+
+    <button onclick="showEmployees()">Show Employees</button>
+    <button onclick="deleteLast()">Delete Last (pop)</button>
+    <button onclick="deleteFirst()">Delete First (shift)</button>
+    <button onclick="showAverage()">Show Average Salary</button>
+    <button onclick="loadAPI()">Load API Employees</button><br><br>
+
+    <div id="output"></div>
+    </div>
+    <script src="script25.js"></script>
+
+</body>
+</html>
